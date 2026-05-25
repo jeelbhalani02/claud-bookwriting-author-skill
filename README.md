@@ -1,5 +1,4 @@
-# claud-bookwriting-author-skill
-A Claude AI skill for book writing, author assistance, story planning, and structured creative workflows.
+
 # 📚 Claude Book Writing Assistant
 
 A custom AI-powered book writing skill for Claude that helps authors create novels, nonfiction books, character arcs, outlines, chapter ideas, and more.
